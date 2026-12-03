@@ -1,5 +1,7 @@
 # Yo, I'm Klesti 👋
 
+<img src="signature.svg" align="right" alt="Do you even have a signature, bro?" width="180">
+
 [selimaj.dev](https://selimaj.dev) · [𝕏](https://x.com/selimajdev) · [Instagram](https://instagram.com/selimaj.dev) · [Email](mailto:contact@selimaj.dev) · [Tip](https://tip.md/selimaj-dev)
 
 Independent builder from Albania · 🦀 Rust · 🔐 Systems · 💸 Crypto<br>
@@ -7,5 +9,3 @@ Independent builder from Albania · 🦀 Rust · 🔐 Systems · 💸 Crypto<br>
 - ⚫ **[Velucid](https://velucid.dev)** (@velucid-dev): infrastructure and tooling for trading strategies
 - 🏗 **[Orus](https://orus.sh)**: home for my tools around privacy, independence and dev tooling
 - 🎮 **[Saturn Client](https://saturnclient.org)**: 33k+ downloads, 1,700+ users, grown from zero
-
-<img src="signature.svg" alt="Do you even have a signature, bro?" width="120">
