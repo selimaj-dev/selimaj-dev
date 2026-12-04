@@ -6,6 +6,6 @@
 
 Independent builder from Albania · 🦀 Rust · 🔐 Systems · 💸 Crypto<br>
 
-- ⚫ **[Velucid](https://velucid.dev)** ([@velucid-dev](github.com/velucid-dev)): infrastructure and tooling for trading strategies
+- ⚫ **[Velucid](https://velucid.dev)** ([@velucid-dev](https://github.com/velucid-dev)): infrastructure and tooling for trading strategies
 - 🏗 **[Orus](https://orus.sh)**: home for my tools around privacy, independence and dev tooling
 - 🎮 **[Saturn Client](https://saturnclient.org)**: 40k+ downloads, 3000+ users, grown from zero
